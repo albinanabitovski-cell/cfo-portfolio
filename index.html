@@ -1,0 +1,1847 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Альбина Набитовская — Chief Financial Officer. Стратегическое финансовое управление, финансовая архитектура бизнеса, операционная эффективность и устойчивый рост.">
+
+    <title>Альбина Набитовская | CFO · Finance & Strategy</title>
+
+    <style>
+
+        /* ЦВЕТОВАЯ ПАЛИТРА */
+
+        :root {
+            --bg: #080f1c;
+            --surface: #111d30;
+            --surface-hover: #192b44;
+            --primary: #83b4ff;
+            --secondary: #a78bfa;
+            --accent: #5eead4;
+            --text: #e8eef8;
+            --muted: #a0aec4;
+            --border: rgba(148, 163, 184, 0.17);
+            --gradient: linear-gradient(
+                120deg, #ffffff, #83b4ff, #a78bfa
+            );
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Arial, sans-serif;
+
+            background:
+                radial-gradient(
+                    ellipse at 10% 0%,
+                    rgba(59, 130, 246, 0.16),
+                    transparent 40%
+                ),
+                radial-gradient(
+                    ellipse at 90% 30%,
+                    rgba(139, 92, 246, 0.10),
+                    transparent 35%
+                ),
+                var(--bg);
+
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary);
+            overflow-wrap: anywhere;
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 5px;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* НАВИГАЦИЯ */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 15, 28, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            color: var(--muted);
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* ГЛАВНЫЙ ЭКРАН */
+
+        .hero {
+            padding: 100px 0 65px;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6.5vw, 78px);
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1.12;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .hero-role {
+            font-size: clamp(23px, 3vw, 35px);
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 20px;
+        }
+
+        .hero-positioning {
+            font-size: clamp(17px, 2vw, 22px);
+            color: var(--muted);
+            margin-top: 8px;
+        }
+
+        .hero-slogan {
+            font-size: clamp(19px, 2.8vw, 29px);
+            font-weight: 500;
+            margin-top: 35px;
+            line-height: 1.5;
+        }
+
+        .hero-description {
+            max-width: 830px;
+            margin-top: 18px;
+            font-size: 18px;
+            color: var(--muted);
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 32px;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 25px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .button-primary {
+            background: linear-gradient(
+                120deg, #93c5fd, #a78bfa
+            );
+            color: #08111f;
+        }
+
+        .button-secondary {
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--text);
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(131, 180, 255, 0.15);
+        }
+
+        /* КЛЮЧЕВЫЕ ПОКАЗАТЕЛИ */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            margin-bottom: 75px;
+        }
+
+        .stat {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 28px 18px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .stat-number {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.3;
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 9px;
+        }
+
+        /* ОБЩИЕ СТИЛИ РАЗДЕЛОВ */
+
+        section {
+            margin-bottom: 75px;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            position: relative;
+            font-size: clamp(26px, 4vw, 36px);
+            line-height: 1.35;
+            padding-left: 18px;
+            margin-bottom: 28px;
+        }
+
+        .section-title::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 4px;
+            bottom: 4px;
+            width: 4px;
+            border-radius: 4px;
+            background: linear-gradient(
+                var(--primary), var(--secondary)
+            );
+        }
+
+        .section-description {
+            max-width: 780px;
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 35px;
+        }
+
+        .panel p + p {
+            margin-top: 18px;
+        }
+
+        /* ПРОФЕССИОНАЛЬНОЕ САММАРИ */
+
+        .summary {
+            font-size: 17px;
+            color: var(--muted);
+        }
+
+        .summary strong {
+            color: var(--text);
+        }
+
+        .summary-accent {
+            margin-top: 25px;
+            padding: 24px;
+            border-left: 3px solid var(--accent);
+            border-radius: 0 10px 10px 0;
+            background: rgba(94, 234, 212, 0.05);
+            color: var(--text);
+            font-size: 17px;
+        }
+
+        /* КАРТОЧКИ ЭКСПЕРТИЗЫ */
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .expertise-card {
+            position: relative;
+            overflow: hidden;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            transition:
+                transform 0.3s ease,
+                border-color 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--primary);
+            background: var(--surface-hover);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+        }
+
+        .expertise-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .expertise-card:hover::after {
+            opacity: 1;
+        }
+
+        .card-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 11px;
+            background: rgba(131, 180, 255, 0.10);
+            color: var(--primary);
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .expertise-card h3 {
+            font-size: 20px;
+            line-height: 1.4;
+            margin-bottom: 13px;
+        }
+
+        .expertise-card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* ЦЕННОСТЬ ДЛЯ БИЗНЕСА */
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .value-card {
+            padding: 27px;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--accent);
+            border-radius: 13px;
+            background: linear-gradient(
+                145deg,
+                rgba(30, 64, 175, 0.14),
+                var(--surface)
+            );
+            transition: transform 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-card h3 {
+            font-size: 19px;
+            color: var(--accent);
+            line-height: 1.4;
+            margin-bottom: 13px;
+        }
+
+        .value-card p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* КЛЮЧЕВЫЕ РЕЗУЛЬТАТЫ */
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .result-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 21px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-size: 15px;
+        }
+
+        .result-icon {
+            flex-shrink: 0;
+            color: var(--accent);
+            font-size: 19px;
+            font-weight: 700;
+        }
+
+        /* ИНСТРУМЕНТЫ */
+
+        .tag-group + .tag-group {
+            margin-top: 25px;
+        }
+
+        .tag-group h3 {
+            font-size: 15px;
+            color: var(--primary);
+            margin-bottom: 14px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 14px;
+            background: rgba(131, 180, 255, 0.05);
+            border: 1px solid rgba(131, 180, 255, 0.20);
+            border-radius: 7px;
+            font-size: 13px;
+            transition: all 0.25s ease;
+        }
+
+        .tag:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: rgba(94, 234, 212, 0.08);
+            transform: translateY(-2px);
+        }
+
+        /* ОБРАЗОВАНИЕ */
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .education-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 25px;
+        }
+
+        .education-type {
+            display: inline-block;
+            padding: 4px 11px;
+            border-radius: 6px;
+            background: rgba(131, 180, 255, 0.09);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 13px;
+        }
+
+        .education-card h3 {
+            font-size: 18px;
+            line-height: 1.45;
+            margin-bottom: 9px;
+        }
+
+        .education-card p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* УПРАВЛЕНЧЕСКАЯ ФИЛОСОФИЯ */
+
+        .philosophy {
+            padding: 45px;
+            background: linear-gradient(
+                135deg, #142b46, #201b3c
+            );
+            border: 1px solid var(--border);
+            border-radius: 20px;
+        }
+
+        .philosophy-quote {
+            font-size: clamp(23px, 3.5vw, 34px);
+            line-height: 1.5;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+
+        .principles {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+        }
+
+        .principle {
+            padding: 15px 18px;
+            background: rgba(255, 255, 255, 0.035);
+            border-left: 2px solid var(--secondary);
+            border-radius: 0 8px 8px 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* КОНТАКТЫ */
+
+        .contact-panel {
+            text-align: center;
+            padding: 55px 30px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: linear-gradient(
+                135deg, #152947, #201b3c
+            );
+        }
+
+        .contact-panel h2 {
+            font-size: clamp(27px, 4vw, 37px);
+            margin-bottom: 16px;
+        }
+
+        .contact-panel p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--muted);
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 13px;
+            margin: 28px 0;
+        }
+
+        .contact-chip {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 0;
+            padding: 12px 20px;
+            background: rgba(8, 15, 28, 0.45);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-chip:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .contact-note {
+            font-size: 13px;
+            margin-bottom: 25px !important;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 30px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* АДАПТИВНЫЙ ДИЗАЙН */
+
+        @media (max-width: 900px) {
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .value-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-links {
+                gap: 14px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .container {
+                padding: 0 18px;
+            }
+
+            .hero {
+                padding: 55px 0 40px;
+            }
+
+            h1 {
+                letter-spacing: -1px;
+            }
+
+            .hero-description {
+                font-size: 16px;
+            }
+
+            .nav-inner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+                padding: 12px 0;
+            }
+
+            .nav-links {
+                gap: 8px 13px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .expertise-grid,
+            .value-grid,
+            .results-grid,
+            .education-grid,
+            .principles {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                gap: 10px;
+                margin-bottom: 45px;
+            }
+
+            .stat {
+                padding: 20px 12px;
+            }
+
+            .panel,
+            .expertise-card,
+            .value-card,
+            .philosophy {
+                padding: 23px;
+            }
+
+            .summary {
+                font-size: 15px;
+            }
+
+            .summary-accent {
+                padding: 18px;
+                font-size: 15px;
+            }
+
+            section {
+                margin-bottom: 45px;
+            }
+
+            .contact-links,
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .contact-panel {
+                padding: 35px 20px;
+            }
+
+            .contact-chip {
+                text-align: center;
+            }
+        }
+
+        /* ОТКЛЮЧЕНИЕ АНИМАЦИИ */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+
+        /* ВЕРСИЯ ДЛЯ ПЕЧАТИ */
+
+        @media print {
+
+            body {
+                background: white;
+                color: #172033;
+            }
+
+            nav, .hero-buttons, .button {
+                display: none;
+            }
+
+            h1 {
+                background: none;
+                color: #172033;
+                -webkit-text-fill-color: #172033;
+            }
+
+            .panel,
+            .expertise-card,
+            .value-card,
+            .result-item,
+            .education-card,
+            .stat,
+            .philosophy,
+            .contact-panel,
+            .contact-chip,
+            .principle,
+            .summary-accent {
+                background: white;
+                color: #172033;
+                border: 1px solid #ccd5e0;
+                break-inside: avoid;
+            }
+
+            p, .summary, .stat-label,
+            .hero-positioning, .principle {
+                color: #374151 !important;
+            }
+
+            a, .eyebrow, .section-label,
+            .stat-number, .hero-role,
+            .value-card h3, .education-type,
+            .tag-group h3, .card-number,
+            .result-icon {
+                color: #234a80;
+            }
+
+            .summary strong {
+                color: #172033;
+            }
+
+            .hero {
+                padding: 20px 0;
+            }
+
+            section {
+                margin-bottom: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- НАВИГАЦИЯ -->
+
+    <nav aria-label="Основная навигация">
+
+        <div class="container nav-inner">
+
+            <a href="#" class="logo">
+                AN / CFO
+            </a>
+
+            <div class="nav-links">
+
+                <a href="#about">Обо мне</a>
+
+                <a href="#expertise">Экспертиза</a>
+
+                <a href="#value">Ценность для бизнеса</a>
+
+                <a href="#education">Образование</a>
+
+                <a href="#contacts">Контакты</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+
+        <header class="hero">
+
+            <div class="eyebrow">
+                Executive Profile / Finance &amp; Strategy
+            </div>
+
+            <h1>Альбина Набитовская</h1>
+
+            <div class="hero-role">
+                Chief Financial Officer
+            </div>
+
+            <div class="hero-positioning">
+                Стратегический финансовый партнёр бизнеса
+            </div>
+
+            <div class="hero-slogan">
+                Финансовая стратегия. Эффективность.
+                Устойчивый рост.
+            </div>
+
+            <p class="hero-description">
+
+                Создаю финансовые системы, которые превращают
+                данные в управленческие решения, обеспечивают
+                прозрачность бизнеса и формируют основу
+                для его устойчивого масштабирования.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="button button-primary"
+                   href="#contacts">
+
+                    Связаться со мной
+
+                </a>
+
+                <a class="button button-secondary"
+                   href="#expertise">
+
+                    Моя экспертиза
+
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- КЛЮЧЕВЫЕ ПОКАЗАТЕЛИ -->
+
+        <div class="stats">
+
+            <div class="stat">
+
+                <div class="stat-number">18+</div>
+
+                <div class="stat-label">
+                    Лет в финансах
+                </div>
+
+            </div>
+
+            <div class="stat">
+
+                <div class="stat-number">10+</div>
+
+                <div class="stat-label">
+                    Лет в роли CFO / Deputy CFO
+                </div>
+
+            </div>
+
+            <div class="stat">
+
+                <div class="stat-number">MBA</div>
+
+                <div class="stat-label">
+                    Финансы
+                </div>
+
+            </div>
+
+            <div class="stat">
+
+                <div class="stat-number">B2</div>
+
+                <div class="stat-label">
+                    Английский язык
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ПРОФЕССИОНАЛЬНОЕ САММАРИ -->
+
+        <section id="about">
+
+            <div class="section-label">
+                01 / Executive Summary
+            </div>
+
+            <h2 class="section-title">
+                Обо мне
+            </h2>
+
+            <div class="panel summary">
+
+                <p>
+
+                    <strong>Финансовый руководитель</strong>
+                    с более чем 18-летним опытом в финансах
+                    и более чем 10-летним опытом на позициях
+                    CFO и заместителя CFO в торговых,
+                    дистрибуционных и e-commerce компаниях.
+
+                </p>
+
+                <p>
+
+                    Создаю финансовую архитектуру бизнеса —
+                    от построения финансовой функции с нуля
+                    до трансформации и развития существующих
+                    систем управления в условиях роста
+                    и масштабирования.
+
+                </p>
+
+                <p>
+
+                    Моя экспертиза объединяет стратегическое
+                    финансовое управление, операционную
+                    эффективность, инвестиционный анализ,
+                    управление капиталом, цифровую трансформацию
+                    и развитие финансовых команд.
+
+                </p>
+
+                <p>
+
+                    Помогаю собственникам и генеральным
+                    директорам видеть реальную экономику бизнеса,
+                    принимать обоснованные управленческие решения,
+                    выявлять точки роста прибыльности
+                    и обеспечивать финансовую устойчивость компании.
+
+                </p>
+
+                <div class="summary-accent">
+
+                    <strong>Мой подход</strong> — превратить
+                    финансовую функцию из инструмента учета
+                    и контроля в полноценного стратегического
+                    партнёра бизнеса, ориентированного
+                    на повышение эффективности
+                    и рост стоимости компании.
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- КЛЮЧЕВАЯ ЭКСПЕРТИЗА -->
+
+        <section id="expertise">
+
+            <div class="section-label">
+                02 / Core Expertise
+            </div>
+
+            <h2 class="section-title">
+                Профессиональная экспертиза
+            </h2>
+
+            <p class="section-description">
+
+                Комплексное управление финансовой функцией:
+                от стратегии и архитектуры финансовых процессов
+                до операционной эффективности и развития бизнеса.
+
+            </p>
+
+            <div class="expertise-grid">
+
+                <article class="expertise-card">
+
+                    <div class="card-number">01</div>
+
+                    <h3>
+                        Стратегическое финансовое управление
+                    </h3>
+
+                    <p>
+
+                        Формирование финансовой стратегии,
+                        среднесрочное планирование,
+                        финансовое сопровождение масштабирования
+                        бизнеса, взаимодействие с собственниками,
+                        CEO и Советом директоров.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">02</div>
+
+                    <h3>
+                        Финансовая архитектура бизнеса
+                    </h3>
+
+                    <p>
+
+                        Построение финансовой функции с нуля,
+                        внедрение бюджетного управления,
+                        формирование систем управленческого учета,
+                        отчетности и консолидации
+                        BS / P&amp;L / CF.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">03</div>
+
+                    <h3>
+                        Прибыльность и операционная эффективность
+                    </h3>
+
+                    <p>
+
+                        Управление затратами, контроль
+                        маржинальности продуктовых направлений,
+                        анализ unit-экономики, план-фактный
+                        анализ и выявление резервов повышения
+                        рентабельности.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">04</div>
+
+                    <h3>
+                        Управление капиталом и финансированием
+                    </h3>
+
+                    <p>
+
+                        Управление оборотным капиталом,
+                        дебиторской задолженностью, ликвидностью
+                        и денежными потоками. Привлечение
+                        банковского финансирования, оптимизация
+                        кредитного портфеля, казначейство
+                        и валютный контроль.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">05</div>
+
+                    <h3>
+                        Инвестиции и финансовая аналитика
+                    </h3>
+
+                    <p>
+
+                        Разработка финансовых моделей,
+                        оценка инвестиционных проектов,
+                        анализ финансовых показателей
+                        и экономическое обоснование
+                        управленческих решений.
+                        NPV, IRR, DCF.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">06</div>
+
+                    <h3>
+                        Финансовый контроль и управление рисками
+                    </h3>
+
+                    <p>
+
+                        Развитие системы внутреннего контроля,
+                        проведение внутренних аудитов,
+                        регламентация финансовых процессов,
+                        налоговое планирование,
+                        бухгалтерский учет, МСФО и РСБУ.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">07</div>
+
+                    <h3>
+                        Автоматизация финансовой функции
+                    </h3>
+
+                    <p>
+
+                        Автоматизация управленческой отчетности,
+                        развитие учетных систем,
+                        участие во внедрении корпоративных
+                        информационных решений
+                        и повышение прозрачности финансовых данных.
+
+                    </p>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-number">08</div>
+
+                    <h3>
+                        Финансовое лидерство и управление командами
+                    </h3>
+
+                    <p>
+
+                        Руководство финансово-экономическими
+                        блоками и бухгалтерскими службами.
+                        Формирование системного подхода
+                        к управлению, финансовой дисциплины
+                        и культуры ответственности за результат.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ЦЕННОСТЬ ДЛЯ БИЗНЕСА -->
+
+        <section id="value">
+
+            <div class="section-label">
+                03 / Business Value
+            </div>
+
+            <h2 class="section-title">
+                Какую ценность я создаю для бизнеса
+            </h2>
+
+            <div class="value-grid">
+
+                <article class="value-card">
+
+                    <h3>
+                        Прозрачность бизнеса
+                    </h3>
+
+                    <p>
+
+                        Формирование единой и достоверной
+                        картины финансовых результатов
+                        для собственников и руководства.
+
+                    </p>
+
+                </article>
+
+                <article class="value-card">
+
+                    <h3>
+                        Управляемая прибыльность
+                    </h3>
+
+                    <p>
+
+                        Повышение прозрачности маржинальности,
+                        контроль затрат и выявление резервов
+                        операционной эффективности.
+
+                    </p>
+
+                </article>
+
+                <article class="value-card">
+
+                    <h3>
+                        Финансовая устойчивость
+                    </h3>
+
+                    <p>
+
+                        Эффективное управление ликвидностью,
+                        оборотным капиталом, долговой нагрузкой
+                        и финансовыми рисками.
+
+                    </p>
+
+                </article>
+
+                <article class="value-card">
+
+                    <h3>
+                        Готовность к масштабированию
+                    </h3>
+
+                    <p>
+
+                        Построение финансовых систем
+                        и процессов, способных поддерживать
+                        рост бизнеса.
+
+                    </p>
+
+                </article>
+
+                <article class="value-card">
+
+                    <h3>
+                        Обоснованные решения
+                    </h3>
+
+                    <p>
+
+                        Финансовое моделирование,
+                        инвестиционный анализ
+                        и экономическая оценка
+                        управленческих инициатив.
+
+                    </p>
+
+                </article>
+
+                <article class="value-card">
+
+                    <h3>
+                        Эффективная финансовая функция
+                    </h3>
+
+                    <p>
+
+                        Автоматизация, системность процессов,
+                        финансовая дисциплина
+                        и развитие команд.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- КОНСОЛИДИРОВАННЫЕ РЕЗУЛЬТАТЫ -->
+
+        <section id="results">
+
+            <div class="section-label">
+                04 / Selected Achievements
+            </div>
+
+            <h2 class="section-title">
+                Ключевые профессиональные результаты
+            </h2>
+
+            <div class="results-grid">
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Построение финансовых функций
+                        с нуля и развитие финансовой
+                        архитектуры растущего бизнеса.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Внедрение систем бюджетного управления,
+                        план-фактного анализа и регулярной
+                        управленческой консолидации.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Повышение прозрачности маржинальности
+                        продуктовых направлений
+                        и управляемости операционных затрат.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Привлечение банковского финансирования
+                        и оптимизация кредитного портфеля.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Оптимизация управления дебиторской
+                        задолженностью и организация
+                        казначейской функции.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Разработка финансовых моделей
+                        и экономическая оценка
+                        инвестиционных проектов.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Развитие внутреннего контроля,
+                        оптимизация налогообложения
+                        и снижение финансовых рисков.
+                    </span>
+
+                </div>
+
+                <div class="result-item">
+
+                    <span class="result-icon">✓</span>
+
+                    <span>
+                        Автоматизация финансовых процессов
+                        и участие во внедрении корпоративных
+                        информационных систем.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- УПРАВЛЕНЧЕСКАЯ ФИЛОСОФИЯ -->
+
+        <section id="leadership">
+
+            <div class="section-label">
+                05 / Leadership Philosophy
+            </div>
+
+            <h2 class="section-title">
+                Управленческая философия
+            </h2>
+
+            <div class="philosophy">
+
+                <div class="philosophy-quote">
+
+                    Финансы — не только контроль прошлого,
+                    но и инструмент управления будущим бизнеса.
+
+                </div>
+
+                <div class="principles">
+
+                    <div class="principle">
+                        Системность и стратегическое мышление
+                    </div>
+
+                    <div class="principle">
+                        Высокая финансовая дисциплина
+                    </div>
+
+                    <div class="principle">
+                        Ориентация на рост стоимости бизнеса
+                    </div>
+
+                    <div class="principle">
+                        Баланс контроля и развития
+                    </div>
+
+                    <div class="principle">
+                        Партнёрство с собственниками и CEO
+                    </div>
+
+                    <div class="principle">
+                        Ответственность за бизнес-результат
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- МЕТОДОЛОГИЯ И ИНСТРУМЕНТЫ -->
+
+        <section id="tools">
+
+            <div class="section-label">
+                06 / Methodology &amp; Tools
+            </div>
+
+            <h2 class="section-title">
+                Методология и инструменты
+            </h2>
+
+            <div class="panel">
+
+                <div class="tag-group">
+
+                    <h3>Финансовое управление</h3>
+
+                    <div class="tags">
+
+                        <span class="tag">Бюджетирование</span>
+
+                        <span class="tag">Финансовое планирование</span>
+
+                        <span class="tag">Казначейство</span>
+
+                        <span class="tag">Working Capital</span>
+
+                        <span class="tag">Cash Flow Management</span>
+
+                        <span class="tag">Cost Management</span>
+
+                        <span class="tag">Финансовый контроль</span>
+
+                        <span class="tag">Риск-менеджмент</span>
+
+                        <span class="tag">Банковское финансирование</span>
+
+                    </div>
+
+                </div>
+
+                <div class="tag-group">
+
+                    <h3>Отчетность и стандарты</h3>
+
+                    <div class="tags">
+
+                        <span class="tag">P&amp;L</span>
+
+                        <span class="tag">Balance Sheet</span>
+
+                        <span class="tag">Cash Flow</span>
+
+                        <span class="tag">IFRS / МСФО</span>
+
+                        <span class="tag">РСБУ</span>
+
+                        <span class="tag">Консолидация</span>
+
+                        <span class="tag">Управленческий учет</span>
+
+                        <span class="tag">Бухгалтерский учет</span>
+
+                        <span class="tag">Налоговое планирование</span>
+
+                    </div>
+
+                </div>
+
+                <div class="tag-group">
+
+                    <h3>Аналитика и инвестиции</h3>
+
+                    <div class="tags">
+
+                        <span class="tag">Финансовое моделирование</span>
+
+                        <span class="tag">NPV</span>
+
+                        <span class="tag">IRR</span>
+
+                        <span class="tag">DCF</span>
+
+                        <span class="tag">Unit-экономика</span>
+
+                        <span class="tag">План-фактный анализ</span>
+
+                        <span class="tag">Инвестиционный анализ</span>
+
+                        <span class="tag">Анализ маржинальности</span>
+
+                    </div>
+
+                </div>
+
+                <div class="tag-group">
+
+                    <h3>Информационные системы</h3>
+
+                    <div class="tags">
+
+                        <span class="tag">1С: Бухгалтерия</span>
+
+                        <span class="tag">1С: Торговля и склад</span>
+
+                        <span class="tag">КонсультантПлюс</span>
+
+                        <span class="tag">
+                            Автоматизация управленческой отчетности
+                        </span>
+
+                        <span class="tag">
+                            Корпоративные информационные системы
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ОБРАЗОВАНИЕ И КВАЛИФИКАЦИИ -->
+
+        <section id="education">
+
+            <div class="section-label">
+                07 / Education &amp; Qualifications
+            </div>
+
+            <h2 class="section-title">
+                Образование и квалификации
+            </h2>
+
+            <div class="education-grid">
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        MBA
+                    </span>
+
+                    <h3>
+                        Финансы
+                    </h3>
+
+                    <p>
+                        РАНХиГС при Президенте РФ
+                    </p>
+
+                    <p>
+                        Высшая школа финансов и менеджмента
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Магистратура
+                    </span>
+
+                    <h3>
+                        Бизнес-коучинг
+                    </h3>
+
+                    <p>
+                        НИУ «Высшая школа экономики»
+                    </p>
+
+                    <p>
+                        Факультет социальных наук
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Executive Education
+                    </span>
+
+                    <h3>
+                        Management Essentials
+                    </h3>
+
+                    <p>
+                        Санкт-Петербургский государственный
+                        университет
+                    </p>
+
+                    <p>
+                        Практическая школа менеджмента
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Высшее образование
+                    </span>
+
+                    <h3>
+                        Экономика и управление
+                    </h3>
+
+                    <p>
+                        Башкирский государственный университет
+                    </p>
+
+                    <p>
+                        Экономический факультет
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Professional Qualification
+                    </span>
+
+                    <h3>
+                        Аттестат профессионального бухгалтера
+                    </h3>
+
+                    <p>
+                        НИУ «Высшая школа экономики»
+                    </p>
+
+                    <p>
+                        Главный бухгалтер
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        International Standards
+                    </span>
+
+                    <h3>
+                        МСФО и финансовый учет
+                    </h3>
+
+                    <p>
+                        Institute of Certified Financial Managers
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Professional Development
+                    </span>
+
+                    <h3>
+                        Школа финансового директора
+                    </h3>
+
+                    <p>
+                        РАНХиГС при Президенте РФ
+                    </p>
+
+                    <p>
+                        Высшая школа финансов и менеджмента
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <span class="education-type">
+                        Languages
+                    </span>
+
+                    <h3>
+                        Языковые компетенции
+                    </h3>
+
+                    <p>
+                        Русский — родной
+                    </p>
+
+                    <p>
+                        Английский — B2, Upper-Intermediate
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- КОНТАКТЫ -->
+
+        <section id="contacts">
+
+            <div class="contact-panel">
+
+                <div class="eyebrow">
+                    Let's Connect
+                </div>
+
+                <h2>
+                    Открыта к профессиональному диалогу
+                </h2>
+
+                <p>
+
+                    Стратегическое финансовое управление,
+                    развитие финансовой функции,
+                    повышение эффективности
+                    и масштабирование бизнеса.
+
+                </p>
+
+                <div class="contact-links">
+
+                    <a class="contact-chip"
+                       href="tel:+79261901049">
+
+                        +7 (926) 190-10-49
+
+                    </a>
+
+                    <a class="contact-chip"
+                       href="mailto:albina.nabitovski@gmail.com">
+
+                        albina.nabitovski@gmail.com
+
+                    </a>
+
+                    <span class="contact-chip">
+                        Москва, Россия
+                    </span>
+
+                </div>
+
+                <p class="contact-note">
+
+                    Электронная почта —
+                    предпочитаемый способ связи.
+
+                </p>
+
+                <a class="button button-primary"
+                   href="mailto:albina.nabitovski@gmail.com">
+
+                    Обсудить сотрудничество
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="container">
+
+            © Альбина Набитовская
+
+            · CFO · Finance &amp; Strategy
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
